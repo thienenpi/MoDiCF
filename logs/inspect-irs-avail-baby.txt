@@ -1,0 +1,155 @@
+##### baby seed 0
+
+[last epoch 299] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.46157 median=0.42113 | incomplete mean=0.47384 median=0.43261
+  logit : complete mean=-0.1417 | incomplete mean=-0.0812 | spread (std over items)=0.8979
+  Spearman(sig, number of observed modalities) = -0.0304
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=1.1059, norm x std mean=0.0164
+    flag 'image' observed: norm=0.5451, norm x std=0.2673
+    flag 'text' observed: norm=0.5901, norm x std=0.2889
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=+0.0371, std=0.2914, share<0=52.4%, |mean| / spread of logits=0.041
+    sig change  : mean=+0.00694
+  flip test, complete items, mark 'image' missing: logit change mean=+0.1851, share<0=25.7%
+  flip test, complete items, mark 'text' missing: logit change mean=+0.0164, share<0=45.7%
+  sig gap complete - incomplete: total=-0.01227 = content part -0.00533 + flag part -0.00694
+
+[best epoch 82 weights, last-epoch features (approx.)] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.19165 median=0.14181 | incomplete mean=0.18759 median=0.14747
+  logit : complete mean=-1.6169 | incomplete mean=-1.6152 | spread (std over items)=0.7530
+  Spearman(sig, number of observed modalities) = -0.0127
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=0.9035, norm x std mean=0.0142
+    flag 'image' observed: norm=0.4615, norm x std=0.2263
+    flag 'text' observed: norm=0.4462, norm x std=0.2185
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=-0.1238, std=0.2234, share<0=72.3%, |mean| / spread of logits=0.164
+    sig change  : mean=-0.01722
+  flip test, complete items, mark 'image' missing: logit change mean=+0.0579, share<0=42.8%
+  flip test, complete items, mark 'text' missing: logit change mean=-0.2542, share<0=99.9%
+  sig gap complete - incomplete: total=+0.00406 = content part -0.01315 + flag part +0.01722
+##### baby seed 1
+
+[last epoch 299] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.04918 median=0.02746 | incomplete mean=0.04467 median=0.02626
+  logit : complete mean=-3.3818 | incomplete mean=-3.4343 | spread (std over items)=0.8495
+  Spearman(sig, number of observed modalities) = +0.0195
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=1.0250, norm x std mean=0.0151
+    flag 'image' observed: norm=0.3931, norm x std=0.1922
+    flag 'text' observed: norm=0.4137, norm x std=0.2031
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=-0.0991, std=0.1867, share<0=77.8%, |mean| / spread of logits=0.117
+    sig change  : mean=-0.00158
+  flip test, complete items, mark 'image' missing: logit change mean=-0.1357, share<0=96.0%
+  flip test, complete items, mark 'text' missing: logit change mean=+0.0218, share<0=59.1%
+  sig gap complete - incomplete: total=+0.00451 = content part +0.00293 + flag part +0.00158
+
+[best epoch 99 weights, last-epoch features (approx.)] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.08300 median=0.05754 | incomplete mean=0.07039 median=0.05102
+  logit : complete mean=-2.6614 | incomplete mean=-2.7926 | spread (std over items)=0.6817
+  Spearman(sig, number of observed modalities) = +0.0769
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=0.9041, norm x std mean=0.0135
+    flag 'image' observed: norm=0.3876, norm x std=0.1895
+    flag 'text' observed: norm=0.4110, norm x std=0.2018
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=-0.1066, std=0.1066, share<0=87.9%, |mean| / spread of logits=0.156
+    sig change  : mean=-0.00508
+  flip test, complete items, mark 'image' missing: logit change mean=-0.1496, share<0=99.7%
+  flip test, complete items, mark 'text' missing: logit change mean=-0.0449, share<0=78.9%
+  sig gap complete - incomplete: total=+0.01262 = content part +0.00753 + flag part +0.00508
+##### baby seed 2
+
+[last epoch 299] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.04010 median=0.02127 | incomplete mean=0.04626 median=0.02530
+  logit : complete mean=-3.6600 | incomplete mean=-3.4683 | spread (std over items)=0.9274
+  Spearman(sig, number of observed modalities) = -0.0926
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=1.0265, norm x std mean=0.0155
+    flag 'image' observed: norm=0.4746, norm x std=0.2331
+    flag 'text' observed: norm=0.4649, norm x std=0.2272
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=+0.0655, std=0.2913, share<0=45.6%, |mean| / spread of logits=0.071
+    sig change  : mean=+0.00480
+  flip test, complete items, mark 'image' missing: logit change mean=+0.0052, share<0=47.2%
+  flip test, complete items, mark 'text' missing: logit change mean=+0.3039, share<0=0.2%
+  sig gap complete - incomplete: total=-0.00616 = content part -0.00136 + flag part -0.00480
+
+[best epoch 113 weights, last-epoch features (approx.)] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.05972 median=0.03923 | incomplete mean=0.06593 median=0.04392
+  logit : complete mean=-3.0575 | incomplete mean=-2.9158 | spread (std over items)=0.7406
+  Spearman(sig, number of observed modalities) = -0.0899
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=0.8915, norm x std mean=0.0135
+    flag 'image' observed: norm=0.4358, norm x std=0.2141
+    flag 'text' observed: norm=0.4527, norm x std=0.2212
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=+0.1581, std=0.1690, share<0=14.4%, |mean| / spread of logits=0.213
+    sig change  : mean=+0.01010
+  flip test, complete items, mark 'image' missing: logit change mean=+0.0972, share<0=11.9%
+  flip test, complete items, mark 'text' missing: logit change mean=+0.2797, share<0=0.0%
+  sig gap complete - incomplete: total=-0.00621 = content part +0.00389 + flag part -0.01010
+##### baby seed 3
+
+[last epoch 299] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.57282 median=0.54686 | incomplete mean=0.58736 median=0.56297
+  logit : complete mean=0.3753 | incomplete mean=0.4466 | spread (std over items)=0.8982
+  Spearman(sig, number of observed modalities) = -0.0323
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=1.0064, norm x std mean=0.0154
+    flag 'image' observed: norm=0.4030, norm x std=0.1971
+    flag 'text' observed: norm=0.4568, norm x std=0.2242
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=+0.0620, std=0.1738, share<0=34.0%, |mean| / spread of logits=0.069
+    sig change  : mean=+0.00902
+  flip test, complete items, mark 'image' missing: logit change mean=+0.1674, share<0=1.2%
+  flip test, complete items, mark 'text' missing: logit change mean=+0.0263, share<0=45.7%
+  sig gap complete - incomplete: total=-0.01454 = content part -0.00551 + flag part -0.00902
+
+[best epoch 117 weights, last-epoch features (approx.)] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.29234 median=0.24122 | incomplete mean=0.30259 median=0.25251
+  logit : complete mean=-0.9840 | incomplete mean=-0.9146 | spread (std over items)=0.7983
+  Spearman(sig, number of observed modalities) = -0.0434
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=0.8933, norm x std mean=0.0137
+    flag 'image' observed: norm=0.3887, norm x std=0.1901
+    flag 'text' observed: norm=0.4266, norm x std=0.2094
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=+0.0695, std=0.1373, share<0=30.9%, |mean| / spread of logits=0.087
+    sig change  : mean=+0.01457
+  flip test, complete items, mark 'image' missing: logit change mean=+0.1654, share<0=0.0%
+  flip test, complete items, mark 'text' missing: logit change mean=-0.0152, share<0=58.9%
+  sig gap complete - incomplete: total=-0.01025 = content part +0.00432 + flag part -0.01457
+##### baby seed 4
+
+[last epoch 285] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.55423 median=0.52651 | incomplete mean=0.57239 median=0.54608
+  logit : complete mean=0.2918 | incomplete mean=0.3665 | spread (std over items)=0.8608
+  Spearman(sig, number of observed modalities) = -0.0440
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=1.0680, norm x std mean=0.0152
+    flag 'image' observed: norm=0.3987, norm x std=0.1955
+    flag 'text' observed: norm=0.3970, norm x std=0.1944
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=-0.2337, std=0.2022, share<0=86.6%, |mean| / spread of logits=0.271
+    sig change  : mean=-0.04834
+  flip test, complete items, mark 'image' missing: logit change mean=+0.0453, share<0=33.9%
+  flip test, complete items, mark 'text' missing: logit change mean=-0.1936, share<0=92.1%
+  sig gap complete - incomplete: total=-0.01816 = content part -0.06650 + flag part +0.04834
+
+[best epoch 114 weights, last-epoch features (approx.)] avail_mode=concat, 1410 complete / 5640 incomplete items
+  sig   : complete mean=0.28924 median=0.24451 | incomplete mean=0.29111 median=0.24692
+  logit : complete mean=-0.9835 | incomplete mean=-0.9605 | spread (std over items)=0.7152
+  Spearman(sig, number of observed modalities) = -0.0253
+  weights (first layer of the availability head): column L2 norm, and norm x input std
+    content inputs (512 cols): norm mean=0.9367, norm x std mean=0.0135
+    flag 'image' observed: norm=0.3861, norm x std=0.1893
+    flag 'text' observed: norm=0.3914, norm x std=0.1916
+  flip test, incomplete items (real flags - all flags observed):
+    logit change: mean=-0.2016, std=0.1878, share<0=80.2%, |mean| / spread of logits=0.282
+    sig change  : mean=-0.04152
+  flip test, complete items, mark 'image' missing: logit change mean=+0.0359, share<0=25.7%
+  flip test, complete items, mark 'text' missing: logit change mean=-0.2293, share<0=100.0%
+  sig gap complete - incomplete: total=-0.00187 = content part -0.04339 + flag part +0.04152
